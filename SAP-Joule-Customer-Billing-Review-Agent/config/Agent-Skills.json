@@ -1,0 +1,31 @@
+{
+  "format": "illustrative portfolio schema, not SAP import format",
+  "agent": "Customer Billing Review Agent",
+  "skills": [
+    {
+      "name": "Billing discrepancy detection",
+      "execution": "conceptual",
+      "input": "authorized business context",
+      "output": "evidence-backed result"
+    },
+    {
+      "name": "Corrective-action recommendation",
+      "execution": "conceptual",
+      "input": "authorized business context",
+      "output": "evidence-backed result"
+    },
+    {
+      "name": "Escalation routing",
+      "execution": "conceptual",
+      "input": "authorized business context",
+      "output": "evidence-backed result"
+    },
+    {
+      "name": "Billing-review summary",
+      "execution": "conceptual",
+      "input": "authorized business context",
+      "output": "evidence-backed result"
+    }
+  ],
+  "constraints": "Proposed S/4HANA integration only. No credentials, live API calls, SAP exports or verified deployment are included."
+}

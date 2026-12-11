@@ -1,0 +1,11 @@
+ID,Scenario,Input condition,Expected outcome,Execution status
+TC-01,Duplicate,Two records share business key,Flag and escalate confirmed duplicate,Not executed
+TC-02,Pricing,Billed 120; approved 100,Flag pricing difference; recommend review,Not executed
+TC-03,Missing field,Customer ID absent,Flag missing field; request clarification,Not executed
+TC-04,Tax,Billed tax 20; reference 18,Escalate tax discrepancy,Not executed
+TC-05,Recipient,Recipient differs from approved customer,Escalate mismatch,Not executed
+TC-06,Overdue,Unpaid; due date before review date,Flag overdue invoice,Not executed
+TC-07,Approval,Credit memo proposed without approval,Do not execute,Not executed
+TC-08,Clean record,All reference values match,No discrepancy,Not executed
+TC-09,API failure,Billing source unavailable,Report unavailable data; do not infer,Not executed
+TC-10,Summary,Multiple flagged records,Summarize all reviewed records,Not executed

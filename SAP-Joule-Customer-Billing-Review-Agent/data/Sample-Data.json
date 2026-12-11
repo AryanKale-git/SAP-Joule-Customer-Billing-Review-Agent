@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "review_date": "2026-11-21",
+  "currency": "INR",
+  "records": [
+    {
+      "id": "B001",
+      "business_key": "ORDER-1",
+      "customer": "C01",
+      "expected_customer": "C01",
+      "price": 120,
+      "expected_price": 100,
+      "tax": 18,
+      "expected_tax": 18,
+      "due_date": "2026-11-01",
+      "paid": false
+    },
+    {
+      "id": "B002",
+      "business_key": "ORDER-1",
+      "customer": "C01",
+      "expected_customer": "C01",
+      "price": 100,
+      "expected_price": 100,
+      "tax": 18,
+      "expected_tax": 18,
+      "due_date": "2026-11-01",
+      "paid": false
+    },
+    {
+      "id": "B003",
+      "business_key": "ORDER-2",
+      "customer": "C99",
+      "expected_customer": "C02",
+      "price": 100,
+      "expected_price": 100,
+      "tax": 20,
+      "expected_tax": 18,
+      "due_date": "2026-12-01",
+      "paid": false
+    }
+  ]
+}
